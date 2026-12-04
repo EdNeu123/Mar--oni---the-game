@@ -1,5 +1,23 @@
 # MARÉ ONI — Checklist de desenvolvimento
-
-O checklist atualizado está no [guia de MARÉ ONI](MARE-ONI.md#8-checklist-de-produção), junto das regras e do registro de retomada. O jogo é de estratégia com tropas em câmera aérea, com modos planejados para 10, 28 e 50 jogadores totais.
-
-Versão 13: atlas de 20 ilhas macro e 76 províncias, HUD macro com assets gerados, tropas, Provisões, percentual de ataque, combate, captura, relógio e controle do mundo. A próxima entrega é validar dois clientes e ampliar a fila de ataques/alianças.
+Vigente: [base](MARE-ONI-BASE.md), [pipeline visual](PIPELINE-VISUAL.md). Marcar só com evidência; esta revisão documental não executou testes.
+## 0 · Fundação
+- [ ] Backup/place de teste, Rojo build, MCP, auditoria de código/HUD concorrente; confirmar custom local e manifesto.
+## 1 · Guerra jogável
+- [ ] 2 clientes, clique/zoom, rotas terrestres/navais, fila, reserva, custo, combate, captura e recuo.
+- [ ] 4 recursos, renda, cap, domínio e contribuição separados, vitória/empate, fim/reinício.
+- [ ] Validar remotes, ordens inválidas, spam, duplicação e desconexão.
+## 2 · Experiência base
+- [ ] Uma ilha piloto com contorno orgânico/relevo/porto, comparação de screenshots mundial/regional, depois replicar biomas e validar grafo.
+- [ ] HUD final, retrato travado, recursos reais, mapa dominante, safe area/toque, assets em custom com IDs reais; sem botões removidos.
+- [ ] Lobby, seleção dos seis e buffs, gestão T1/T2, treino com bot, tutorial e ajustes.
+## 3 · Rápida 20
+- [ ] Atlas menor, 20 inícios, party/invite/fila e teste publicado de teleporte/reconexão.
+- [ ] Loja/inventário cosmético, persistência/recibo/falhas.
+- [ ] Teste com 20, registrar humanos/bots, FPS, memória, rede, tempo de servidor e erros.
+## 4 · Mundial 50
+- [ ] Atlas maior, 50 inícios, equilíbrio, carga, partida completa e testes fechados.
+- [ ] Testar desktop/mobile, rollback e ausência de regressões; publicação só autorizada.
+## 5 · Incrementos
+- [ ] Doutrinas 3×2, construções, pings/apoio, T3/T4 e polish; após core.
+## Registro
+04/12/2026: reescopo documental; próxima ação marco 0/1. Backup anterior preservado. 

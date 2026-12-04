@@ -1,4 +1,4 @@
-> **Histórico da proposta de arena.** O projeto vigente está no [guia de estratégia com tropas](MARE-ONI.md).
+> **Histórico da proposta de arena.** O projeto vigente está no [guia do jogo base](MARE-ONI-BASE.md). Esta proposta é upgrade separado.
 
 # Os Seis da Maré
 

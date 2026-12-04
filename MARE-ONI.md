@@ -1,3 +1,5 @@
+> **UPGRADE — visão anterior preservada (04/12/2026).** Este guia não é o escopo ativo. Consulte [MARE-ONI-BASE.md](MARE-ONI-BASE.md), [CHECKLIST-MARE-ONI.md](CHECKLIST-MARE-ONI.md) e [BACKLOG-UPGRADES.md](BACKLOG-UPGRADES.md). Regras antigas conflitantes são históricas, não tarefas. Conteúdo original abaixo preservado integralmente.
+
 # MARÉ ONI — Guerras da Maré
 
 *Guia de design, produção e retomada. Versão 1.7. Regras, tempos e volumes são hipóteses de teste.*

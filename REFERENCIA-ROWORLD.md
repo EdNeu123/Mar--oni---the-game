@@ -1,3 +1,5 @@
+> **Referência histórica de mecânica.** O layout vigente, modos e economia estão em [MARE-ONI-BASE.md](MARE-ONI-BASE.md); propostas antigas de barra inferior/10–28 ou 5 facções não prevalecem.
+
 # Roworld → MARÉ ONI
 
 Referência analisada: [Screen Video (1).mp4](<C:/Users/duduz/Downloads/Screen Video (1).mp4>), 7:03, 1920×1080.

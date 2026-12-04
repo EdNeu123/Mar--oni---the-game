@@ -1,12 +1,14 @@
 # Economia de tokens
-
-- Use `rtk` como padrão para comandos de terminal compatíveis neste workspace, em qualquer modelo. Exemplos: `rtk git status`, `rtk git diff`, `rtk rg`.
-- Limite buscas e leituras ao necessário. Para comandos sem filtro compatível, use os limites de saída da ferramenta e selecione os trechos relevantes.
-- Consulte a saída original se o resumo não bastar para diagnosticar uma falha ou conferir dados que precisam ser exatos.
-
+- Use `rtk` como padrão para comandos de terminal compatíveis. Limite buscas e confira saída original se necessário.
 ## Execução e aceite do MARÉ ONI
-
-- Antes de implementar ou corrigir, leia a seção **Regra de entrega e aceite** em `MARE-ONI.md`, o checklist relevante e as referências aplicáveis. Use o pedido mais recente do usuário para definir o escopo.
-- Registre critérios de aceite e evidências. Verifique gameplay, visual e interface no próprio Studio conforme o pedido. Uma checagem técnica isolada cobre só o comportamento que demonstrou.
-- Substituir um requisito, reduzir o escopo ou tratar um protótipo como entrega final exige decisão do usuário. Se algum critério ficar pendente, registre-o como pendente e informe o motivo.
-- Ao finalizar, atualize o guia com a versão, testes realizados e critérios pendentes. Declare entregue somente o que passou pelos parâmetros acordados.
+- Leia [MARE-ONI-BASE.md](MARE-ONI-BASE.md), [CHECKLIST-MARE-ONI.md](CHECKLIST-MARE-ONI.md), [REFERENCIAS-BASE.md](REFERENCIAS-BASE.md) e [PIPELINE-VISUAL.md](PIPELINE-VISUAL.md) antes de editar. Pedido mais recente prevalece. [MARE-ONI.md](MARE-ONI.md) é UPGRADE, não lista de tarefas atuais.
+- Preserve organização, fontes, assets e histórico; leia o código antes de editar, faça commits pequenos e backup. Não destruir place/mapa, reescrever tudo ou publicar automaticamente. Confirmar place de teste, MCP, branch e versão.
+- Prioridade: RTS macro jogável de ponta a ponta, mapa protagonista, 20/50, dois impérios, 6 heróis travados antes da partida, buffs reais, recursos e gestão. Sem seleção de herói durante partida, Investimento, Investida ou botões fixos Recrutar/Atacar. Domínio global ≠ contribuição individual.
+## Customização visual (obrigatória para Codex, Antigravity e Claude Code)
+- Pasta de produção/importação: `D:\projetos roblox\Maré oni\custom` (= custom/ no Git). Verifique caminho literal. Nunca ignore a pasta, não crie cópia perdida nem invente asset IDs. Se remoto, use custom/ relativo e informe limitação local.
+- Antes de redesenhar, abra a referência real e inspecione Studio. Use arte existente ou gerador de imagens disponível (ImageGen/equivalente/NVIDIA tools/nvidia_imagegen.py); gerar por peça sem texto rasterizado. Salve em custom, importe no Studio, atualize asset-manifest.json com ID real e teste carregamento. Não afirmar geração/importação sem evidência.
+- Ilhas são prioridade visual: desenhe costas naturais, proporções diferentes, relevo, biomas, mar, portos e estradas; UMA ilha piloto bem feita antes de replicar. Validar mapa mundial e zoom regional, fronteiras, rotas, cliques, equilíbrio e desempenho. Não aceitar blocos/círculos genéricos como resultado final. Siga PIPELINE-VISUAL.md, compare screenshot antes/depois.
+- Não bloquear gameplay por geração de arte: fallback temporário identificado, registrar pendência; não declarar visual final até validado. HUD dinâmica e compacta, uma fonte de estado, molduras 9-slice, textos reais, safe area Roblox e toque legível. Não sobrescrever arte aprovada por UI genérica.
+## Testes e entrega
+- Marcos: 2 clientes → 20 → 50; doutrinas extras e polish depois do core. Validar servidor, remotes, custos, ownership, idempotência, sem pay-to-win. Rodar Rojo/StyLua/Selene e Studio quando disponíveis; não confundir build, screenshot, bot e cliente real.
+- Atualizar checklist e registro de retomada, evidências, commit, testes executados e pendências. Se faltar gerador, D:, Studio ou permissão, declarar o bloqueio e deixar entrega parcial utilizável. Não forçar push nem publicar sem autorização.

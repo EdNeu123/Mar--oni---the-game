@@ -1,6 +1,6 @@
 # MARÉ ONI — Guerras da Maré
 
-Abra [MARE-ONI.md](MARE-ONI.md) para conhecer o jogo, o checklist, os sistemas de loja, códigos, expansões, os bots e o registro de retomada.
+Comece por [MARE-ONI-BASE.md](MARE-ONI-BASE.md) — jogo base vigente para 20/50 jogadores. [Checklist](CHECKLIST-MARE-ONI.md) · [Referências](REFERENCIAS-BASE.md) · [Pipeline visual obrigatório](PIPELINE-VISUAL.md) · [Pesquisa](PESQUISA-GAMEPLAY.md). [MARE-ONI.md](MARE-ONI.md) é UPGRADE; [Backlog](BACKLOG-UPGRADES.md) preserva ideias.
 
 ## Ambiente local
 
@@ -11,7 +11,7 @@ Abra [MARE-ONI.md](MARE-ONI.md) para conhecer o jogo, o checklist, os sistemas d
 
 ## Imagens conceituais com NVIDIA
 
-As imagens geradas ficam em `custom/`. O pipeline usa o modelo **FLUX 3 Image Klein** da NVIDIA e lê a credencial `NVIDIA_API_KEY` do ambiente do usuário; a chave não é gravada no repositório.
+As imagens geradas ficam em `custom/` (local: `D:\projetos roblox\Maré oni\custom`). Siga o [pipeline visual](PIPELINE-VISUAL.md) e valide importação/IDs e screenshots no Studio. O pipeline usa o modelo **FLUX 3 Image Klein** da NVIDIA e lê a credencial `NVIDIA_API_KEY` do ambiente do usuário; a chave não é gravada no repositório.
 
 ```powershell
 # Listar os presets visuais do MARÉ ONI
@@ -33,7 +33,7 @@ Cada imagem recebe um `.json` ao lado com prompt, modelo, dimensões, hash e ID 
 
 Os assets do painel, papel, minimapa, brasão e botões foram gerados pela API, enviados ao Roblox e aplicados em [HudPolish.client.luau](src/client/HudPolish.client.luau). O manifesto com os IDs fica em [custom/asset-manifest.json](custom/asset-manifest.json).
 
-A HUD macro usa uma barra inferior com facção, jogador, tropas/capacidade, percentual de ataque, Provisões, recrutamento, ataque e relógio/meta de controle. O servidor mantém guarnições por província, renda, combate, captura e controle do mundo. O minimapa marca capitais, portos e disputas. O lugar foi salvo na versão 26.
+O histórico do place v26 (não layout vigente) usa uma barra inferior com facção, jogador, tropas/capacidade, percentual de ataque, Provisões, recrutamento, ataque e relógio/meta de controle. O servidor mantém guarnições por província, renda, combate, captura e controle do mundo. O minimapa marca capitais, portos e disputas. O lugar foi salvo na versão 26.
 
 ## Roblox Studio e MCP
 
@@ -43,4 +43,4 @@ O MCP é servido pelo Roblox Studio. No Codex, verifique a conexão listando os 
 
 ## Próxima tarefa
 
-Validar o núcleo macro com dois clientes: ataque terrestre, ataque naval, recrutamento, captura e controle do mundo. Depois ampliar fila de ataques, alianças e construções.
+Validar o núcleo macro com dois clientes no place de teste, seguir o checklist base, corrigir ilha piloto e HUD com assets reais, depois modos 20/50. Doutrinas e construções extras após loop estável.
