@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MCP do Roblox Studio",
+    "description": "Conecta o agente ao servidor MCP local oficial do Roblox Studio pelo mcp.bat. Requer o Roblox Studio aberto com um lugar carregado e o MCP do Studio ativado."
+  }
+}

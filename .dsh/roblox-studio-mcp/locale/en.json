@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Roblox Studio MCP",
+    "description": "Connects the agent to Roblox Studio's official local MCP server through mcp.bat. Requires Roblox Studio running with a place open and Studio MCP enabled."
+  }
+}

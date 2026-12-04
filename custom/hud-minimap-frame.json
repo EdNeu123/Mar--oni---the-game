@@ -1,0 +1,18 @@
+{
+  "id": "hud-minimap-frame",
+  "title": "Moldura do minimapa",
+  "category": "interface",
+  "model": "black-forest-labs/flux-3-image-klein",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux-3-image-klein",
+  "prompt": "Original game UI asset: square cartography frame for a minimap in a Japanese-inspired maritime strategy game. Aged bronze and matte gold border, deep petrol-teal inner field, small compass ticks at the corners, subtle wave and rope motifs, symmetrical, clean empty center, flat front view, no text, no map, no icons, no watermark, no logo.",
+  "requested_width": 1024,
+  "requested_height": 1024,
+  "steps": 50,
+  "generated_width": 1024,
+  "generated_height": 1024,
+  "format": "JPEG",
+  "file": "hud-minimap-frame.jpg",
+  "sha256": "d970e5d042e90c486ed773eaadc754297afc7396759a3ce4a4022f79f63cb424",
+  "nvidia_request_id": "8b557ce8-8631-4df6-9c73-a1568f441fd5",
+  "generated_at": "2026-12-03T21:49:47.249463+00:00"
+}

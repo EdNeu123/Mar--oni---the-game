@@ -1,0 +1,11 @@
+.tools/
+build/
+repositorios/
+*.rbxl.lock
+.env
+.env.*
+__pycache__/
+
+referencias-mare-oni/originais/
+
+/videoplayback.mp4

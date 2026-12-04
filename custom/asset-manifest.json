@@ -1,0 +1,38 @@
+{
+  "project": "MARÉ ONI — Guerras da Maré",
+  "model": "black-forest-labs/flux-3-image-klein",
+  "placeVersion": 26,
+  "appliedIn": "src/client/HudPolish.client.luau",
+  "assets": [
+    {
+      "id": "hud-panel",
+      "file": "hud-panel.jpg",
+      "robloxAssetId": "rbxassetid://99400266134661",
+      "use": "Moldura de fundo do painel de comando"
+    },
+    {
+      "id": "hud-paper",
+      "file": "hud-paper-clean.png",
+      "robloxAssetId": "rbxassetid://134842412868050",
+      "use": "Textura de papel do cartão de facção"
+    },
+    {
+      "id": "hud-minimap-frame",
+      "file": "hud-minimap-frame.jpg",
+      "robloxAssetId": "rbxassetid://117824820716503",
+      "use": "Moldura do minimapa"
+    },
+    {
+      "id": "hud-crest",
+      "file": "hud-crest.jpg",
+      "robloxAssetId": "rbxassetid://122978843033624",
+      "use": "Brasão do cabeçalho"
+    },
+    {
+      "id": "hud-button",
+      "file": "hud-button-plaque.png",
+      "robloxAssetId": "rbxassetid://131341449933997",
+      "use": "Placa dos botões de ação e de mapa"
+    }
+  ]
+}

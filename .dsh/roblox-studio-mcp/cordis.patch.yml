@@ -1,0 +1,12 @@
+- insert:
+    - id: roblox-studio-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: Roblox_Studio
+        transport: stdio
+        command: cmd.exe
+        args:
+          - '/c'
+          - 'cd /d %LOCALAPPDATA%\Roblox && .\mcp.bat'
+        failOnStartupError: true
+        startupTimeoutMs: 30000

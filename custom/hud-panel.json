@@ -1,0 +1,18 @@
+{
+  "id": "hud-panel",
+  "title": "Moldura de painel da HUD",
+  "category": "interface",
+  "model": "black-forest-labs/flux-3-image-klein",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux-3-image-klein",
+  "prompt": "Original game UI asset: a large rectangular command panel background for a Japanese-inspired maritime strategy game. Deep petrol-teal interior, aged matte gold frame with subtle corner ornaments, weathered lacquer and brass details, symmetrical border with clean empty center, flat front view, no text, no icons, no glyphs, no shadow, no watermark, no logo. Readable at game resolution, restrained saturation, high detail.",
+  "requested_width": 1024,
+  "requested_height": 1024,
+  "steps": 50,
+  "generated_width": 1024,
+  "generated_height": 1024,
+  "format": "JPEG",
+  "file": "hud-panel.jpg",
+  "sha256": "476f52eca482ceeac7fab6dd18326cc3a4934185b1937f340da2f41237f7c8b5",
+  "nvidia_request_id": "d5e28d2e-9dea-462b-b31c-1f1980ea1a82",
+  "generated_at": "2026-12-03T21:49:32.542249+00:00"
+}

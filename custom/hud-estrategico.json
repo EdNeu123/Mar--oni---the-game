@@ -1,0 +1,18 @@
+{
+  "id": "hud-estrategico",
+  "title": "HUD estratégico",
+  "category": "interface",
+  "model": "black-forest-labs/flux-3-image-klein",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux-3-image-klein",
+  "prompt": "Original anime-inspired medieval strategy game HUD concept over a coastal battlefield. Warm parchment panels, muted gold trim and deep petrol accents. Top score and timer bar, corner minimap, selected squad cards, troop order buttons, province status, supply warning and commander power. Clean hierarchy, readable icon shapes, no readable text, no gibberish lettering, no watermark, no logo. Presentation mockup, not a final game screenshot.",
+  "requested_width": 1344,
+  "requested_height": 768,
+  "steps": 50,
+  "generated_width": 1344,
+  "generated_height": 768,
+  "format": "JPEG",
+  "file": "hud-estrategico.jpg",
+  "sha256": "520e89409730cbf971f4a3d5abd6e0bbdaa03029b40be44f786e3a95b50cd7ce",
+  "nvidia_request_id": "0991bc7f-0ea5-408e-9902-6572bdd8b8f0",
+  "generated_at": "2026-12-03T21:29:23.802676+00:00"
+}

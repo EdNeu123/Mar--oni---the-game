@@ -1,0 +1,18 @@
+{
+  "id": "hud-crest",
+  "title": "Brasão do MARÉ ONI",
+  "category": "interface",
+  "model": "black-forest-labs/flux-3-image-klein",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux-3-image-klein",
+  "prompt": "Original game UI emblem: a compact stylized oni crest for the MARÉ ONI strategy game. Angular horned mask inside a diamond seal, matte antique gold linework on a deep petrol-teal square field, restrained Japanese-inspired motifs, flat vector-like game icon, centered, strong silhouette, no text, no letters, no watermark, no logo, no mockup.",
+  "requested_width": 1024,
+  "requested_height": 1024,
+  "steps": 50,
+  "generated_width": 1024,
+  "generated_height": 1024,
+  "format": "JPEG",
+  "file": "hud-crest.jpg",
+  "sha256": "c07b1d9c1d48b11772965ca3170fb66b55abb103ec13a88e5f2b6e7dfba7d2e0",
+  "nvidia_request_id": "79bb9465-461e-46ee-91c3-1280471302b9",
+  "generated_at": "2026-12-03T21:49:54.939579+00:00"
+}

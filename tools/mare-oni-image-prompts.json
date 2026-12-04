@@ -1,0 +1,188 @@
+{
+  "project": "MARÉ ONI — Guerras da Maré",
+  "model": "black-forest-labs/flux-3-image-klein",
+  "style": "Original anime-inspired medieval fantasy set in a Japanese-inspired maritime world. Painterly game key art, bold readable silhouettes, natural materials, cinematic light, restrained saturation, no text, no watermark, no logo, no existing franchise characters.",
+  "defaults": {
+    "width": 1024,
+    "height": 1024,
+    "steps": 50
+  },
+  "presets": [
+    {
+      "id": "comandante-yasumasa",
+      "title": "Yasumasa, senhor da vanguarda",
+      "category": "comandante",
+      "width": 768,
+      "height": 1024,
+      "prompt": "Original anime-inspired medieval fantasy character portrait of Yasumasa, a broad oni warlord of a maritime Japanese-inspired realm. Large oni horns, weathered face, rope belt, layered earth-colored lamellar armor with iron and moss accents. Three-quarter bust, calm aggressive confidence, vanguard commander. Painterly game key art, bold silhouette, cinematic side light, umber and ochre palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "comandante-hirotsune",
+      "title": "Hirotsune, senhor das marés",
+      "category": "comandante",
+      "width": 768,
+      "height": 1024,
+      "prompt": "Original anime-inspired medieval fantasy character portrait of Hirotsune, a disciplined sea lord from a Japanese-inspired maritime realm. Tall pointed helmet, long silver hair, sea-green lamellar armor with wave motifs and weathered brass. Three-quarter bust, composed strategic gaze, coastal wind. Painterly game key art, bold silhouette, cinematic overcast light, teal and sea-green palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "comandante-tomotsugu",
+      "title": "Tomotsugu, guardião do estandarte",
+      "category": "comandante",
+      "width": 768,
+      "height": 1024,
+      "prompt": "Original anime-inspired medieval fantasy character portrait of Tomotsugu, a steadfast banner guardian from a Japanese-inspired maritime realm. Two pale braids, dark lacquered helmet, burgundy and ivory lamellar armor, folded linen banner behind the shoulder. Three-quarter bust, protective stance, quiet resolve. Painterly game key art, bold silhouette, soft autumn light, burgundy and bone palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "comandante-kanetomo",
+      "title": "Kanetomo, senhor do outono",
+      "category": "comandante",
+      "width": 768,
+      "height": 1024,
+      "prompt": "Original anime-inspired medieval fantasy character portrait of Kanetomo, an autumn warlord from a Japanese-inspired maritime realm. Gold crown, copper mane, crimson and maple-orange lamellar armor, falling red leaves. Three-quarter bust, proud and calculating expression. Painterly game key art, bold silhouette, warm late-afternoon light, crimson gold and copper palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "comandante-kiyochika",
+      "title": "Kiyochika, senhor da bruma",
+      "category": "comandante",
+      "width": 768,
+      "height": 1024,
+      "prompt": "Original anime-inspired medieval fantasy character portrait of Kiyochika, a mysterious mist lord from a Japanese-inspired maritime realm. Pale hair, cracked porcelain half-mask that reveals a calm human face, cold violet armor, drifting fog. Three-quarter bust, eerie composure without gore. Painterly game key art, bold silhouette, cold diffused light, violet and silver palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "comandante-kojiro",
+      "title": "Kojiro, senhor da laca",
+      "category": "comandante",
+      "width": 768,
+      "height": 1024,
+      "prompt": "Original anime-inspired medieval fantasy character portrait of Kojiro, a counterattack duelist from a Japanese-inspired maritime realm. Black hair, wine-red collar, polished black lacquer plates with crimson cord, disciplined posture. Three-quarter bust, controlled intensity. Painterly game key art, bold silhouette, hard rim light, black wine-red and ivory palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "pantano-yasumasa",
+      "title": "Pântano de Yasumasa",
+      "category": "regiao",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired fantasy strategy game environment concept of a vast tidal marsh region seen from a high command camera. Low wooden boardwalks between reed islands, ochre moss, dark peat water, turf, carved totems above the reeds, subtle tidal channels. Overcast humid light, layered fog. Painterly concept art with readable paths and landmarks, low silhouettes. No text, no watermark, no logo."
+    },
+    {
+      "id": "fortaleza-kanetomo",
+      "title": "Fortaleza de Kanetomo",
+      "category": "regiao",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired fantasy strategy game environment concept of a three-terrace Japanese-inspired fortress on a coastal hill, viewed from a high command camera. Red-leaved trees, pale limestone, lacquered wood, bronze fittings, visible stairs and ramps, central gate and side approaches. Autumn late-afternoon light. Painterly concept art with clear tactical readability. No text, no watermark, no logo."
+    },
+    {
+      "id": "ilha-dos-sinos",
+      "title": "Ilha dos Sinos",
+      "category": "regiao",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired fantasy strategy game environment concept of an isolated island reached by ship, with a stone lighthouse, small temple, stone anchorage and crimson lilies. Gray rock, green sea, amber lanterns, winding footpaths visible from a high command camera. Painterly concept art, clear landmarks and coast, misty maritime atmosphere. No text, no watermark, no logo."
+    },
+    {
+      "id": "costa-hirotsune",
+      "title": "Costa de Hirotsune",
+      "category": "regiao",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired fantasy strategy game environment concept of a lively crossing coast with pale cliffs, white foam, timber ports, rope bridges, green banners and small warships. High command camera, strategic routes and docks readable, bright overcast sea light. Painterly concept art, bold coastal shapes. No text, no watermark, no logo."
+    },
+    {
+      "id": "cascatas-kiyochika",
+      "title": "Cascatas de Kiyochika",
+      "category": "regiao",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired fantasy strategy game environment concept of hidden violet stone waterfalls and narrow paths, clear water, localized mist at the map edges, cold ferns and pale rocks. High command camera, concealed routes readable through terrain. Painterly concept art, cool diffused light, violet and silver palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "dominio-kojiro",
+      "title": "Domínio de Kojiro",
+      "category": "regiao",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired fantasy strategy game environment concept of a crossroads domain with black-lacquered fortresses, crimson banners, raw cloth market awnings, angular tiled roofs and roads branching around a central stronghold. High command camera, multiple flank routes readable. Painterly concept art, strong black crimson and bone palette. No text, no watermark, no logo."
+    },
+    {
+      "id": "sino-afogado",
+      "title": "Sino Afogado",
+      "category": "evento",
+      "width": 1024,
+      "height": 1024,
+      "prompt": "Original anime-inspired fantasy game key art of a flooded stone crypt beneath a strait, a massive ancient bronze bell chained above dark water, a distant armored guardian silhouette on a ritual platform, amber lanterns and cold blue reflections. Mysterious epic atmosphere, no gore, no combat. Painterly concept art, strong central silhouette. No text, no watermark, no logo."
+    },
+    {
+      "id": "mapa-mundi",
+      "title": "Atlas-múndi de vinte ilhas",
+      "category": "mapa",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired fantasy strategy map of a maritime world with twenty distinct islands, open sea, five separated landmasses, dotted naval routes, ports and strategic chokepoints. Antique cartography mixed with painterly game concept art, warm parchment, muted teal ocean, brass compass rose and subtle territorial borders. Clear readable topology from above. No text, no labels, no watermark, no logo."
+    },
+    {
+      "id": "hud-estrategico",
+      "title": "HUD estratégico",
+      "category": "interface",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original anime-inspired medieval strategy game HUD concept over a coastal battlefield. Warm parchment panels, muted gold trim and deep petrol accents. Top score and timer bar, corner minimap, selected squad cards, troop order buttons, province status, supply warning and commander power. Clean hierarchy, readable icon shapes, no readable text, no gibberish lettering, no watermark, no logo. Presentation mockup, not a final game screenshot."
+    },
+    {
+      "id": "hud-panel",
+      "title": "Moldura de painel da HUD",
+      "category": "interface",
+      "width": 1024,
+      "height": 1024,
+      "prompt": "Original game UI asset: a large rectangular command panel background for a Japanese-inspired maritime strategy game. Deep petrol-teal interior, aged matte gold frame with subtle corner ornaments, weathered lacquer and brass details, symmetrical border with clean empty center, flat front view, no text, no icons, no glyphs, no shadow, no watermark, no logo. Readable at game resolution, restrained saturation, high detail."
+    },
+    {
+      "id": "hud-paper",
+      "title": "Textura de papel da HUD",
+      "category": "interface",
+      "width": 1024,
+      "height": 1024,
+      "prompt": "Seamless warm parchment paper texture for a strategy game interface. Ivory, sand and pale ochre fibers, subtle foxing stains, faint deckled grain, no border, no text, no symbols, no objects, flat scan, soft even lighting, tileable game UI material, restrained contrast."
+    },
+    {
+      "id": "hud-minimap-frame",
+      "title": "Moldura do minimapa",
+      "category": "interface",
+      "width": 1024,
+      "height": 1024,
+      "prompt": "Original game UI asset: square cartography frame for a minimap in a Japanese-inspired maritime strategy game. Aged bronze and matte gold border, deep petrol-teal inner field, small compass ticks at the corners, subtle wave and rope motifs, symmetrical, clean empty center, flat front view, no text, no map, no icons, no watermark, no logo."
+    },
+    {
+      "id": "hud-crest",
+      "title": "Brasão do MARÉ ONI",
+      "category": "interface",
+      "width": 1024,
+      "height": 1024,
+      "prompt": "Original game UI emblem: a compact stylized oni crest for the MARÉ ONI strategy game. Angular horned mask inside a diamond seal, matte antique gold linework on a deep petrol-teal square field, restrained Japanese-inspired motifs, flat vector-like game icon, centered, strong silhouette, no text, no letters, no watermark, no logo, no mockup."
+    },
+    {
+      "id": "hud-button",
+      "title": "Placa de botão da HUD",
+      "category": "interface",
+      "width": 1024,
+      "height": 512,
+      "prompt": "Original game UI asset: horizontal command button plaque for a Japanese-inspired maritime strategy game. Deep petrol-teal center, aged matte gold border, subtle lacquer and brass corner details, symmetrical, clean empty center for a label, flat front view, no text, no icons, no glyphs, no watermark, no logo."
+    },
+    {
+      "id": "mapa-macro-50",
+      "title": "Atlas macro para 50 jogadores",
+      "category": "mapa",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original hand-painted fantasy strategy world map, top-down view. Twelve large islands with distinct coastlines, open sea, five softly tinted regions, mountain ranges, cedar forests, marshes, pale ash slopes, autumn woods, rivers, natural harbors and narrow sea passages. Warm parchment coastlines, muted teal ocean, small gold cartography marks and dotted travel lanes. Large readable landmasses with open interior space. Peaceful cartography, no conflict, no weapons, no text, no labels, no letters, no UI panels, no watermark, no logo."
+    },
+    {
+      "id": "mapa-macro-20",
+      "title": "Atlas de 20 ilhas para 50 jogadores",
+      "category": "mapa",
+      "width": 1344,
+      "height": 768,
+      "prompt": "Original hand-painted fantasy strategy world map, top-down view. Twenty islands of varied sizes and spacing, from small outposts to large campaign islands, arranged across a wide teal ocean. Five softly tinted regions with mountain ranges, cedar forests, marshes, pale ash slopes, autumn woods, rivers, natural harbors and narrow sea passages. Warm parchment coastlines, muted teal ocean, small gold cartography marks and dotted travel lanes. Large readable landmasses with open interior space. Peaceful cartography, no conflict, no weapons, no text, no labels, no letters, no UI panels, no watermark, no logo."
+    }
+  ]
+}

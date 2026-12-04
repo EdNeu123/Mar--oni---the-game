@@ -1,0 +1,34 @@
+{
+  "name": "MareOni",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "MareOni": {
+        "$path": "src/server"
+      }
+    },
+    "ReplicatedStorage": {
+      "MareOni": {
+        "$path": "src/shared"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "MareOni": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "StarterGui": {
+      "MareOniInterface": {
+        "$className": "ScreenGui",
+        "$path": "src/ui"
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": false
+      }
+    }
+  }
+}

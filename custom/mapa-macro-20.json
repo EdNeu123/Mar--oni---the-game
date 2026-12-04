@@ -1,0 +1,18 @@
+{
+  "id": "mapa-macro-20",
+  "title": "Atlas de 20 ilhas para 50 jogadores",
+  "category": "mapa",
+  "model": "black-forest-labs/flux-3-image-klein",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux-3-image-klein",
+  "prompt": "Original hand-painted fantasy strategy world map, top-down view. Twenty islands of varied sizes and spacing, from small outposts to large campaign islands, arranged across a wide teal ocean. Five softly tinted regions with mountain ranges, cedar forests, marshes, pale ash slopes, autumn woods, rivers, natural harbors and narrow sea passages. Warm parchment coastlines, muted teal ocean, small gold cartography marks and dotted travel lanes. Large readable landmasses with open interior space. Peaceful cartography, no conflict, no weapons, no text, no labels, no letters, no UI panels, no watermark, no logo.",
+  "requested_width": 1344,
+  "requested_height": 768,
+  "steps": 50,
+  "generated_width": 1344,
+  "generated_height": 768,
+  "format": "JPEG",
+  "file": "mapa-macro-20.jpg",
+  "sha256": "00c45f69e765267e978f1b418bc9cfbe2198b8ed23b3ab0a2c094010c5ed7101",
+  "nvidia_request_id": "4e5e4a0f-2ffa-4304-8072-255849f42107",
+  "generated_at": "2026-12-03T22:21:26.356058+00:00"
+}
