@@ -12,12 +12,16 @@ Vigente: [base](MARE-ONI-BASE.md), [pipeline visual](PIPELINE-VISUAL.md). Marcar
 - [ ] Lobby, seleção dos seis e buffs, gestão T1/T2, treino com bot, tutorial e ajustes.
 ## 3 · Rápida 20
 - [ ] Atlas menor, 20 inícios, party/invite/fila e teste publicado de teleporte/reconexão.
-- [ ] Loja/inventário cosmético, persistência/recibo/falhas.
+- [ ] Loja/inventário cosmético, catálogo de seis padrões canônicos, preview, persistência/recibo/falhas; seguir LOJA-SKINS-DLC.md.
+- [ ] Conferir seis retratos com PERSONAGENS-CANONE.md; nenhuma troca de identidade ou buff por skin.
 - [ ] Teste com 20, registrar humanos/bots, FPS, memória, rede, tempo de servidor e erros.
 ## 4 · Mundial 50
 - [ ] Atlas maior, 50 inícios, equilíbrio, carga, partida completa e testes fechados.
 - [ ] Testar desktop/mobile, rollback e ausência de regressões; publicação só autorizada.
 ## 5 · Incrementos
 - [ ] Doutrinas 3×2, construções, pings/apoio, T3/T4 e polish; após core.
+## 6 · Conteúdo comercial após core
+- [ ] Primeira coleção de skins, verificar fidelidade e igualdade de atributos.
+- [ ] DLC piloto Crônicas de Yasumasa, teste solo/coop, posse e grupo misto; demais capítulos só após aprovação. Nenhuma venda de conteúdo indisponível.
 ## Registro
 04/12/2026: reescopo documental; próxima ação marco 0/1. Backup anterior preservado. 

@@ -2,6 +2,8 @@
 
 Comece por [MARE-ONI-BASE.md](MARE-ONI-BASE.md) — jogo base vigente para 20/50 jogadores. [Checklist](CHECKLIST-MARE-ONI.md) · [Referências](REFERENCIAS-BASE.md) · [Pipeline visual obrigatório](PIPELINE-VISUAL.md) · [Pesquisa](PESQUISA-GAMEPLAY.md). [MARE-ONI.md](MARE-ONI.md) é UPGRADE; [Backlog](BACKLOG-UPGRADES.md) preserva ideias.
 
+[Cânone visual dos seis](PERSONAGENS-CANONE.md) · [Plano de loja, skins e DLCs](LOJA-SKINS-DLC.md).
+
 ## Ambiente local
 
 - `src/server`, `src/shared`, `src/client` e `src/ui` são os pontos de entrada do projeto Rojo. São diretórios de arranque para o protótipo.

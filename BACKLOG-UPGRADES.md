@@ -10,6 +10,6 @@
 | Investida/Favor, Investimento, Provisões antigas, seleção durante partida | incoerentes com base, não restaurar sem decisão |
 | Clãs, ranking, temporadas, replay, maestria cosmética | após estabilidade e persistência |
 | Bots Hard/Extreme e aprendizado | Normal comprovado |
-| Códigos, passes, DLC, capítulos | loja segura; sem vantagem paga |
+| Códigos, passes, DLC, capítulos | catálogo e seis Crônicas planejados em [LOJA-SKINS-DLC.md](LOJA-SKINS-DLC.md); produção após core/loja seguros; sem vantagem paga |
 | Cinemática, rigs, animações e cenários hipercomplexos | polish após núcleo; identidade visual base continua obrigatória |
 Backup: branch preserva fontes e docs; não inclui alterações locais ou place não versionado. Antes de mudanças futuras, salvar cópia do place/exportar, branch por marco, commits pequenos, flags e testes. Restaurar arquivos específicos sem resetar main ou perder trabalho recente. 
