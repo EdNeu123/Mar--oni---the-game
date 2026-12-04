@@ -13,6 +13,7 @@ Vigente: [base](MARE-ONI-BASE.md), [pipeline visual](PIPELINE-VISUAL.md). Marcar
 ## 3 · Rápida 20
 - [ ] Atlas menor, 20 inícios, party/invite/fila e teste publicado de teleporte/reconexão.
 - [ ] Loja/inventário cosmético, catálogo de seis padrões canônicos, preview, persistência/recibo/falhas; seguir LOJA-SKINS-DLC.md.
+- [ ] Redeem: modal, campanhas públicas editáveis sem deploy, administração autorizada, concessão idempotente no perfil, expiração, duplicação concorrente, falha/retry, propagação entre servidores e DLC interno; seguir SISTEMA-REDEEM.md.
 - [ ] Conferir seis retratos com PERSONAGENS-CANONE.md; nenhuma troca de identidade ou buff por skin.
 - [ ] Teste com 20, registrar humanos/bots, FPS, memória, rede, tempo de servidor e erros.
 ## 4 · Mundial 50
@@ -23,5 +24,6 @@ Vigente: [base](MARE-ONI-BASE.md), [pipeline visual](PIPELINE-VISUAL.md). Marcar
 ## 6 · Conteúdo comercial após core
 - [ ] Primeira coleção de skins, verificar fidelidade e igualdade de atributos.
 - [ ] DLC piloto Crônicas de Yasumasa, teste solo/coop, posse e grupo misto; demais capítulos só após aprovação. Nenhuma venda de conteúdo indisponível.
+- [ ] Incrementos Redeem: bônus e features suportados, códigos individuais/direcionados, estoque global com reconciliação, painel admin e compensação automática opcional.
 ## Registro
 04/12/2026: reescopo documental; próxima ação marco 0/1. Backup anterior preservado. 
