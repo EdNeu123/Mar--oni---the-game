@@ -33,6 +33,310 @@
       "file": "hud-button-plaque.png",
       "robloxAssetId": "rbxassetid://131341449933997",
       "use": "Placa dos botões de ação e de mapa"
+    },
+    {
+      "id": "abertura-yasumasa-v2",
+      "file": "abertura-yasumasa-v2.jpg",
+      "robloxAssetId": "rbxassetid://95025589475962",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Approved",
+      "sha256": "941FCBF461B64D71C4E9288E70A3619CA810911709B01E40EAB6FF64C4F936C0"
+    },
+    {
+      "id": "abertura-hirotsune-v2",
+      "file": "abertura-hirotsune-v2.jpg",
+      "robloxAssetId": "rbxassetid://114906072958405",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Approved",
+      "sha256": "3E0FF8CE63A1538F90EDF82D1CD1EDE1F2ABC5DD706626B3EBDC0C3D97D0733B"
+    },
+    {
+      "id": "abertura-tomotsugu-v2",
+      "file": "abertura-tomotsugu-v2.jpg",
+      "robloxAssetId": "rbxassetid://128563164222247",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Approved",
+      "sha256": "0747F232FE61E279A634F8AEA1A3D9AB4322300C3D70DFDA1A3344B0223DB47D"
+    },
+    {
+      "id": "abertura-kanetomo-v2",
+      "file": "abertura-kanetomo-v2.jpg",
+      "robloxAssetId": "rbxassetid://84146598752697",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Approved",
+      "sha256": "96F7CFC978DE20CE919938FECE33EECE06E3E6A2B6B956214B792F97C9B38DEE"
+    },
+    {
+      "id": "abertura-kojiro-v2",
+      "file": "abertura-kojiro-v2.jpg",
+      "robloxAssetId": "rbxassetid://119841232372353",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Approved",
+      "sha256": "361B377995610FBB6E566A5A59FFE1C7CB4F735A116F45A74CF165727FDDAA49"
+    },
+    {
+      "id": "abertura-kiyochika-v2",
+      "file": "abertura-kiyochika-v2.jpg",
+      "robloxAssetId": "rbxassetid://118290567405827",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Approved",
+      "sha256": "34180F3B7AFCC24EFDFC85165E30A826F2577C8815DF6D644B17827A664B8414"
+    },
+    {
+      "id": "abertura-placa-v2",
+      "file": "abertura-placa-v2.png",
+      "robloxAssetId": "rbxassetid://131042496602621",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Approved",
+      "sha256": "C3C18793871251AA7FBDD579C76EC5C36487B7071D747FAD5D75125EC2A95BAE"
+    },
+    {
+      "id": "abertura-atlas-v2",
+      "file": "abertura-atlas-v2.jpg",
+      "robloxAssetId": "rbxassetid://104025079332335",
+      "use": "Abertura cinematográfica",
+      "source": "OpenAI ImageGen",
+      "moderation": "Reviewing",
+      "sha256": "B3D8FD4719E69E982661A41E468C4640A6E35F4C3680CCC501FABD7A008F7BA9"
+    },
+    {
+      "id": "abertura-tema-v2",
+      "file": "abertura-tema-v2.wav",
+      "robloxAssetId": "rbxassetid://105875248827745",
+      "use": "Abertura cinematográfica",
+      "source": "Composição e síntese originais",
+      "moderation": "Reviewing",
+      "sha256": "1FA237BF191F7E9FC650C189F306603EA9D1CBFF3CBCB725BEB047ABE5D7C3C8"
+    },
+    {
+      "id": "abertura-3d-yasumasa",
+      "file": "capitaes-abertura.rbxmx",
+      "robloxAssetId": "rbxassetid://121645946922143",
+      "use": "Modelo 3D do capitão no menu",
+      "source": "Roblox Studio Mesh Generation"
+    },
+    {
+      "id": "abertura-3d-hirotsune",
+      "file": "capitaes-abertura.rbxmx",
+      "robloxAssetId": "rbxassetid://128431655178061",
+      "use": "Modelo 3D do capitão no menu",
+      "source": "Roblox Studio Mesh Generation"
+    },
+    {
+      "id": "abertura-3d-tomotsugu",
+      "file": "capitaes-abertura.rbxmx",
+      "robloxAssetId": "rbxassetid://128675026776656",
+      "use": "Modelo 3D do capitão no menu",
+      "source": "Roblox Studio Mesh Generation"
+    },
+    {
+      "id": "abertura-3d-kanetomo",
+      "file": "capitaes-abertura.rbxmx",
+      "robloxAssetId": "rbxassetid://113101722472452",
+      "use": "Modelo 3D do capitão no menu",
+      "source": "Roblox Studio Mesh Generation"
+    },
+    {
+      "id": "abertura-3d-kiyochika",
+      "file": "capitaes-abertura.rbxmx",
+      "robloxAssetId": "rbxassetid://111012025137690",
+      "use": "Modelo 3D do capitão no menu",
+      "source": "Roblox Studio Mesh Generation"
+    },
+    {
+      "id": "abertura-3d-kojiro",
+      "file": "capitaes-abertura.rbxmx",
+      "robloxAssetId": "rbxassetid://82532319805828",
+      "use": "Modelo 3D do capitão no menu",
+      "source": "Roblox Studio Mesh Generation"
+    },
+    {
+      "id": "tomotsugu-piloto-tranca-b",
+      "file": "tomotsugu-2d/tranca-b.png",
+      "robloxAssetId": "rbxassetid://97344900958781",
+      "use": "Piloto 2D de Tomotsugu",
+      "sha256": "df74420a51d7eac4ba0a663d154740b63aba75da697a00a820bf7b245a6978d7"
+    },
+    {
+      "id": "tomotsugu-piloto-tomotsugu",
+      "file": "tomotsugu-2d/tomotsugu.png",
+      "robloxAssetId": "rbxassetid://71624863161141",
+      "use": "Piloto 2D de Tomotsugu",
+      "sha256": "3eb41e2c8edc3a68051ca2518b41b289748cb5eeefed6c1d08f85bea53375f36"
+    },
+    {
+      "id": "tomotsugu-piloto-tranca-a",
+      "file": "tomotsugu-2d/tranca-a.png",
+      "robloxAssetId": "rbxassetid://79930849865174",
+      "use": "Piloto 2D de Tomotsugu",
+      "sha256": "f7ede935151dddce4481ac000b8eaea48d25d5aa386d63c04452b1a73b903e37"
+    },
+    {
+      "id": "tomotsugu-piloto-estudo-porcelana",
+      "file": "tomotsugu-2d/estudo-porcelana.png",
+      "robloxAssetId": "rbxassetid://93029800309598",
+      "use": "Piloto 2D de Tomotsugu",
+      "sha256": "131924c3ab95099ee23b83666ac85dca448a44b7b2627a2f0392aa373248bc59"
+    },
+    {
+      "id": "tomotsugu-piloto-lirio",
+      "file": "tomotsugu-2d/lirio.png",
+      "robloxAssetId": "rbxassetid://70721890034828",
+      "use": "Piloto 2D de Tomotsugu",
+      "sha256": "f23624db2720c1fcccdbd8a99cbf5c13b9c27ff6f983a6016d3ec2bf7bf8999a"
+    },
+    {
+      "id": "vitrine-dlc-pantano",
+      "file": "tomotsugu-2d/vitrine-pantano.jpg",
+      "robloxAssetId": "rbxassetid://111155002327620",
+      "use": "Prévia da DLC no menu",
+      "sha256": "9de1b95c9c8669f5bdd67ba3b9f750996d2339e20e99ddeb389197ed300a5118"
+    },
+    {
+      "id": "menu-canon-yasumasa",
+      "file": "menu-canon-yasumasa.jpg",
+      "robloxAssetId": "rbxassetid://138795366042196",
+      "use": "Rotação 2D dos capitães",
+      "sha256": "f285b8796020f45eec449751332c268bfab69eeeac03ddca67664acd20255524"
+    },
+    {
+      "id": "menu-canon-kanetomo",
+      "file": "menu-canon-kanetomo.jpg",
+      "robloxAssetId": "rbxassetid://98721217935357",
+      "use": "Rotação 2D dos capitães",
+      "sha256": "6d1b3fc6320865db442da167f1cfd1b0ac6b1f88d7ed17a7d7cf17760cf536f8"
+    },
+    {
+      "id": "menu-canon-hirotsune",
+      "file": "menu-canon-hirotsune.jpg",
+      "robloxAssetId": "rbxassetid://82759956325377",
+      "use": "Rotação 2D dos capitães",
+      "sha256": "c70cd90f7cbfd702f24303565d8f49424475296ef76c50e7830bcb722b3408fb"
+    },
+    {
+      "id": "menu-canon-kojiro",
+      "file": "menu-canon-kojiro.jpg",
+      "robloxAssetId": "rbxassetid://82015298608342",
+      "use": "Rotação 2D dos capitães",
+      "sha256": "a41c3cbcd61097f089eb7f9706575470da040a54099e31cd86be1bd9e13e964b"
+    },
+    {
+      "id": "menu-canon-kiyochika",
+      "file": "menu-canon-kiyochika.jpg",
+      "robloxAssetId": "rbxassetid://88785336959218",
+      "use": "Rotação 2D dos capitães",
+      "sha256": "4f47b6dce0fdbd83aada45a6d0d72ef6ab5dbfe7e2fbb6adc2b2c2d95164d094"
+    },
+    {
+      "id": "menu-lapidado-yasumasa",
+      "file": "menu-lapidado-yasumasa.png",
+      "robloxAssetId": "rbxassetid://85110962276274",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "77a123cd2f797edc78879813e78431e73e86877791d524fc1bb42a919a46259d"
+    },
+    {
+      "id": "menu-lapidado-hirotsune",
+      "file": "menu-lapidado-hirotsune.png",
+      "robloxAssetId": "rbxassetid://114832947770049",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "6739b9c169cd6c9fbebef086bc91cc08dc831031fb4b118b6484e543b9e0b018"
+    },
+    {
+      "id": "menu-lapidado-kanetomo",
+      "file": "menu-lapidado-kanetomo.png",
+      "robloxAssetId": "rbxassetid://97111219894376",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "7eb56e528ba2a22fc2287048e60913b03206f50ee465d02a95c0eb31709476f7"
+    },
+    {
+      "id": "menu-lapidado-kiyochika",
+      "file": "menu-lapidado-kiyochika.png",
+      "robloxAssetId": "rbxassetid://81172160154165",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "948aa5ddc9e6e29c9e5bee59738a6736c59328d590ebed5243a121add60ae372"
+    },
+    {
+      "id": "menu-lapidado-kojiro",
+      "file": "menu-lapidado-kojiro.png",
+      "robloxAssetId": "rbxassetid://77406384187303",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "577a6389107c144e30a45f413c2b5452655cd5770ad13c18921db78eb49ee2b4"
+    },
+    {
+      "id": "menu-lapidado-loja",
+      "file": "menu-lapidado-loja.jpg",
+      "robloxAssetId": "rbxassetid://126874476965845",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "5009c2b685cb8661fe5d43ac7a90b76f8f2d147116a5474f4da173b320f6dec9"
+    },
+    {
+      "id": "menu-lapidado-config",
+      "file": "menu-lapidado-config.jpg",
+      "robloxAssetId": "rbxassetid://131544186823738",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "665127c78e634664eb49213195ad381b758fa3612b17fbd075ad66957cc23c2a"
+    },
+    {
+      "id": "menu-lapidado-skin",
+      "file": "menu-lapidado-skin.png",
+      "robloxAssetId": "rbxassetid://95627507951040",
+      "source": "ImageGen",
+      "use": "Menu e vitrine",
+      "sha256": "0959ec562e8b1f77d65825702c234cc206227a86fc73a5be7e81e67eb3d9ff06"
+    },
+    {
+      "id": "menu-cenario-config",
+      "file": "menu-cenario-config.jpg",
+      "robloxAssetId": "rbxassetid://131193705283454",
+      "source": "ImageGen",
+      "use": "Cenário com a largura integral da faixa original",
+      "sha256": "d539855d0f9cdcb2015b60ea64a24d55fee270dc3371e9054a6523ced58b397a"
+    },
+    {
+      "id": "menu-cenario-loja",
+      "file": "menu-cenario-loja.jpg",
+      "robloxAssetId": "rbxassetid://123664332191491",
+      "source": "ImageGen",
+      "use": "Cenário com a largura integral da faixa original",
+      "sha256": "b88941a39f15255bcb4b12317c907dfa03b8186cb20e8a19d79c74f5202581a4"
+    },
+    {
+      "id": "menu-vitrine-loja",
+      "file": "menu-vitrine-loja.jpg",
+      "robloxAssetId": "rbxassetid://87735439058018",
+      "source": "ImageGen",
+      "use": "Cenário ou moldura da interface",
+      "sha256": "4cc64b43dd6c373ec7ef713233ae1b3521779a32b0c4b384cd3bd210d067c2aa"
+    },
+    {
+      "id": "menu-vitrine-config",
+      "file": "menu-vitrine-config.jpg",
+      "robloxAssetId": "rbxassetid://87068638897783",
+      "source": "ImageGen",
+      "use": "Cenário ou moldura da interface",
+      "sha256": "c406f3a22539cfeab9d578ecbc7a73798b1e1822e4ea278477cd031d6d000ce8"
+    },
+    {
+      "id": "menu-vitrine-botoes",
+      "file": "menu-vitrine-botoes.png",
+      "robloxAssetId": "rbxassetid://112452451368304",
+      "source": "ImageGen",
+      "use": "Cenário ou moldura da interface",
+      "sha256": "bb66ce62325af20e07379a62beb4f2deb94fdfe1f185cc5eea6a1ad45ea63765"
     }
   ]
 }

@@ -8,6 +8,7 @@
       }
     },
     "ReplicatedStorage": {
+      "CapitaesAbertura": { "$path": "custom/capitaes-abertura.rbxmx" },
       "MareOni": {
         "$path": "src/shared"
       }
